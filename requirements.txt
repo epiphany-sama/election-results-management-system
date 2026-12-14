@@ -1,7 +1,14 @@
 asgiref==3.13.0
+dj-database-url==3.1.2
 Django==5.2.20
+gunicorn==27.0.1
 mysql-connector-python==26.10.0
 mysqlclient==2.3.2
+psycopg==3.3.10
+psycopg-binary==3.3.10
+PyMySQL==1.2.4
 python-decouple==3.8
+SQLAlchemy==2.1.10
 sqlparse==0.6.1
+typing_extensions==4.16.0
 tzdata==2026.6
