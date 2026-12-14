@@ -104,6 +104,27 @@
             font-size: 14px;
         }
 
+        nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #1e3a5f;
+        padding: 10px 15px;
+        border-radius: 5px;
+        background: #e8f0fa;
+        font-size: 14px;
+    }
+
+    nav a:hover, nav a.active {
+        background: #1e3a5f;
+        color: white;
+    }
+
         @media (max-width: 600px) {
             body {
                 padding: 20px 12px;
@@ -120,6 +141,7 @@
             th, td {
                 padding: 12px 10px;
             }
+
         }
     </style>
 
@@ -127,6 +149,10 @@
 
 <body>  
     <div class="container">  
+        <nav>
+            <a href="/">Polling Unit Results</a>
+            <a href="/add-polling-unit/">Add Polling Unit</a>
+        </nav>
         <h1>Total Results by Local Government</h1>        <p class="subtitle">Aggregated polling unit results grouped by political party.</p>
 
 
